@@ -1,0 +1,227 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/site-map",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "SiteMapPage",
+      "patterns": [
+        "/site-map"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/product/*",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "ProductPage",
+      "patterns": [
+        "/product/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/solutions",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "SolutionsPage",
+      "patterns": [
+        "/solutions"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/who-we-help",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "WhoWeHelpListPage",
+      "patterns": [
+        "/who-we-help"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/wind-hail-deductible-calculator",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "WindHailDeductibleCalculatorPage",
+      "patterns": [
+        "/wind-hail-deductible-calculator"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/contact",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "ContactPage",
+      "patterns": [
+        "/contact"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/terms-conditions",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "TermsConditionsPage",
+      "patterns": [
+        "/terms-conditions"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/license-numbers",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "LicenseNumbersPage",
+      "patterns": [
+        "/license-numbers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/who-we-help/*",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "WhoWeHelpPage",
+      "patterns": [
+        "/who-we-help/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/who-we-help/partners",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "WhoWeHelpPartnersPage",
+      "patterns": [
+        "/who-we-help/partners"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    },
+    {
+      "id": "type:/old-pages/electronic-agreement",
+      "kind": "page-type",
+      "introducedAt": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac",
+      "cls": "OldPagesElectronicAgreementPage",
+      "patterns": [
+        "/old-pages/electronic-agreement"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "2ae258679715c11587fd049dc5c4356a972b06fde7778584fc31bfe6844e1eac"
+      }
+    }
+  ]
+}

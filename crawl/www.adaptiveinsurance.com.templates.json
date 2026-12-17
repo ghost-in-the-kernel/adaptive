@@ -1,0 +1,2213 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://www.adaptiveinsurance.com/",
+  "origin": "https://www.adaptiveinsurance.com",
+  "pagesRead": 30,
+  "menu": [
+    {
+      "to": "https://www.adaptiveinsurance.com/solutions",
+      "href": "/solutions",
+      "text": "View all solutions →",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "solutions"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/gridprotect-power-outage-coverage",
+      "href": "/product/gridprotect-power-outage-coverage",
+      "text": "GridProtect Power Outage",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/wind-hail-deductible-buy-back-commercial",
+      "href": "/product/wind-hail-deductible-buy-back-commercial",
+      "text": "Wind / Hail",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/wind-hail-deductible-buy-back-residential",
+      "href": "/product/wind-hail-deductible-buy-back-residential",
+      "text": "Wind / Hail",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/residential-flood-coverage",
+      "href": "/product/residential-flood-coverage",
+      "text": "Flood",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/restaurant-recovery",
+      "href": "/product/restaurant-recovery",
+      "text": "Restaurant Recovery",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/earthquake-deductible-buy-back-residential",
+      "href": "/product/earthquake-deductible-buy-back-residential",
+      "text": "Earthquake",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/earthquake-deductible-buy-back-commercial",
+      "href": "/product/earthquake-deductible-buy-back-commercial",
+      "text": "Earthquake",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/product/equipment-breakdown-coverage",
+      "href": "/product/equipment-breakdown-coverage",
+      "text": "Equipment Breakdown",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/who-we-help",
+      "href": "/who-we-help",
+      "text": "Who We Help",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "who-we-help-list"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/who-we-help/agents-and-brokers",
+      "href": "/who-we-help/agents-and-brokers",
+      "text": "Agents",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "who-we-help"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/who-we-help/partners",
+      "href": "/who-we-help/partners",
+      "text": "Partners",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "who-we-help-partners"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/who-we-help/businesses",
+      "href": "/who-we-help/businesses",
+      "text": "Commercial",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "who-we-help"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/who-we-help/residential",
+      "href": "/who-we-help/residential",
+      "text": "Residential",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "who-we-help"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/blog",
+      "href": "/blog",
+      "text": "Blog",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "blog"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator",
+      "href": "/wind-hail-deductible-calculator",
+      "text": "Deductible Buy-Back Calculator",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "wind-hail-deductible-calculator"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/about",
+      "href": "/about",
+      "text": "About",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "about"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/contact",
+      "href": "/contact",
+      "text": "Contact",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "contact"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "careers"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/terms-conditions",
+      "href": "/terms-conditions",
+      "text": "Terms of Use",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "terms-conditions"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/license-numbers",
+      "href": "/license-numbers",
+      "text": "License #s",
+      "region": "header",
+      "seenOn": "https://www.adaptiveinsurance.com/",
+      "template": "license-numbers"
+    },
+    {
+      "to": "https://www.adaptiveinsurance.com/",
+      "href": "/",
+      "text": "",
+      "hidden": true,
+      "seenOn": "https://www.adaptiveinsurance.com/site-map",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Adaptive Insurance | Specialty Insurance for Climate and Weather Risk",
+      "sharedHeadings": [
+        "Specialty Insurance +Technology Solutions for HyResidential",
+        "Our Partners",
+        "Adaptive is pioneering the path to climate resilience",
+        "Coverage to Fill the Gaps",
+        "Climate Solutions",
+        "Deductible Buy-Back",
+        "Specialty Coverage",
+        "Let’s Collaborate",
+        "Who We Help",
+        "Agents",
+        "Partners",
+        "Commercial",
+        "Residential",
+        "Adaptive In The News",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "site-map",
+          "count": 1,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/",
+            "to": "https://www.adaptiveinsurance.com/site-map",
+            "href": "/site-map",
+            "text": "Site Map",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Solutions"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-0']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Who We Help"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-1']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Resources"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-2']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "GridProtect Power Outage"
+          ],
+          "region": "main",
+          "xpath": "//a[@title='GridProtect Power Outage']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Flood"
+          ],
+          "region": "main",
+          "xpath": "//a[@title='Flood']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Wind / Hail"
+          ],
+          "region": "main",
+          "xpath": "//a[@title='Wind / Hail']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Earthquake"
+          ],
+          "region": "main",
+          "xpath": "//a[@title='Earthquake']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Equipment Breakdown"
+          ],
+          "region": "main",
+          "xpath": "//a[@title='Equipment Breakdown']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Restaurant Recovery"
+          ],
+          "region": "main",
+          "xpath": "//a[@title='Restaurant Recovery']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Solutions"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-3']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Who We Help"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-4']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Resources"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-5']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "site-map",
+      "name": "SiteMapPage",
+      "urlPatterns": [
+        "/site-map"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/site-map"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Site Map | Adaptive Insurance",
+      "sharedHeadings": [
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/site-map"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/site-map"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /who-we-help/partners, shares 70% of its layout and 25% of its headings)"
+      }
+    },
+    {
+      "id": "product",
+      "name": "ProductPage",
+      "urlPatterns": [
+        "/product/*"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/product/equipment-breakdown-coverage",
+        "https://www.adaptiveinsurance.com/product/gridprotect-power-outage-coverage",
+        "https://www.adaptiveinsurance.com/product/wind-hail-deductible-buy-back-commercial",
+        "https://www.adaptiveinsurance.com/product/wind-hail-deductible-buy-back-residential",
+        "https://www.adaptiveinsurance.com/product/residential-flood-coverage",
+        "https://www.adaptiveinsurance.com/product/restaurant-recovery",
+        "https://www.adaptiveinsurance.com/product/earthquake-deductible-buy-back-residential",
+        "https://www.adaptiveinsurance.com/product/earthquake-deductible-buy-back-commercial"
+      ],
+      "repeated": true,
+      "knownUrls": 8,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "How Does It Work?",
+        "What’s Included",
+        "How Are Claims Handled?",
+        "Real World Examples",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "site-map",
+          "count": 6,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/product/equipment-breakdown-coverage",
+            "to": "https://www.adaptiveinsurance.com/site-map",
+            "href": "/site-map",
+            "text": "Site Map",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 8,
+          "seenOn": "https://www.adaptiveinsurance.com/product/equipment-breakdown-coverage"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 8,
+          "seenOn": "https://www.adaptiveinsurance.com/product/equipment-breakdown-coverage"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 8 pages read look alike (layout 90% the same, headings 21%) and share the address pattern /product/*; joined by: the layouts agree, with some headings shared (21 comparisons); a listing: nearly the same layout, in one folder pattern (5 comparisons); 2 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 21
+          },
+          {
+            "rule": "listing-folder",
+            "pairs": 5
+          }
+        ],
+        "apart": 2
+      }
+    },
+    {
+      "id": "solutions",
+      "name": "SolutionsPage",
+      "urlPatterns": [
+        "/solutions"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/solutions"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Specialty Insurance Solutions | Adaptive Insurance",
+      "sharedHeadings": [
+        "Residential Climate Solutions",
+        "GridProtect Power Outage Coverage",
+        "Flood",
+        "Residential Deductible Buy-Back",
+        "Earthquake",
+        "Wind/Hail",
+        "Commercial Climate Solutions",
+        "Commercial Deductible Buy-Back",
+        "Commercial Specialty Coverage",
+        "Equipment Breakdown Coverage",
+        "Restaurant Recovery",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/solutions"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/solutions"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /who-we-help, shares 80% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "who-we-help-list",
+      "name": "WhoWeHelpListPage",
+      "urlPatterns": [
+        "/who-we-help"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/who-we-help"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Who We Help | Adaptive Insurance",
+      "sharedHeadings": [
+        "Agents + Brokers",
+        "Partners",
+        "Commercial",
+        "Residential",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /site-map, shares 67% of its layout and 20% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/blog"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Insights on Climate Risk and Parametric Insurance | Adaptive",
+      "sharedHeadings": [
+        "Insights",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 5,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/blog",
+            "to": "https://www.adaptiveinsurance.com/blog/how-to-know-if-your-flood-insurance-coverage-is-enough",
+            "href": "/blog/how-to-know-if-your-flood-insurance-coverage-is-enough",
+            "text": "Read Article"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Solutions"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-0']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/blog"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Who We Help"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-1']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/blog"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Resources"
+          ],
+          "region": "header",
+          "xpath": "//div[@id='w-dropdown-toggle-2']",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/blog"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/blog"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/blog"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /site-map, shares 43% of its layout and 50% of its headings)"
+      }
+    },
+    {
+      "id": "wind-hail-deductible-calculator",
+      "name": "WindHailDeductibleCalculatorPage",
+      "urlPatterns": [
+        "/wind-hail-deductible-calculator"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Wind/Hail Deductible Buy-Back Calculator | Adaptive Insurance",
+      "sharedHeadings": [
+        "How a Buy-Back Works",
+        "Start with the current policy",
+        "Price the gap",
+        "Reduce out-of-pocket expense",
+        "Frequently Asked Questions",
+        "What is a deductible buy-back?",
+        "How is a deductible buy-back different from my existing policy?",
+        "Does this replace the current homeowners or commercial insurance?",
+        "How does a claim actually work?",
+        "What types of properties are eligible?",
+        "How do I get a quote and bind a policy?",
+        "I’m an agent. Can I get this calculator for my own website?",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "What is a deductible buy-back?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What is a deductible buy-back?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is a deductible buy-back different from my existing p..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How is a deductible buy-back different')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does this replace the current homeowners or commercial in..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Does this replace the current homeowners')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How does a claim actually work?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How does a claim actually work?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What types of properties are eligible?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What types of properties are eligible?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How do I get a quote and bind a policy?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How do I get a quote and bind a policy?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "I’m an agent. Can I get this calculator for my own website?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'I’m an agent. Can I get this calculator')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /site-map, shares 68% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "What Is Adaptive Insurance | Specialty MGA and Insurtech Platform",
+      "sharedHeadings": [
+        "We can’t stand by as the protection gap from climate and weather costs",
+        "With climate shifting, insurance should too",
+        "Why We’re Different",
+        "Data-Driven",
+        "Specialty Solutions",
+        "Built for Speed",
+        "Trusted Financial Strength",
+        "Our Team",
+        "Mike Gulla",
+        "Arik Yelovitch",
+        "Ann Byington",
+        "Jessie Zhu",
+        "Brett Sobol",
+        "Jean Monteiro",
+        "Gusty Clarke",
+        "Jack Rollins",
+        "Devin Gray",
+        "Adaptive In The News",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/about"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/about"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /who-we-help/partners, shares 56% of its layout and 5% of its headings)"
+      }
+    },
+    {
+      "id": "contact",
+      "name": "ContactPage",
+      "urlPatterns": [
+        "/contact"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/contact"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Contact Adaptive Insurance | Specialty Climate Coverage",
+      "sharedHeadings": [
+        "Contact Us",
+        "Agent",
+        "Partner",
+        "Claims",
+        "First Name*",
+        "Last Name*",
+        "Email Address*",
+        "Company Name",
+        "What can we help with?*",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "site-map",
+          "count": 1,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/contact",
+            "to": "https://www.adaptiveinsurance.com/site-map",
+            "href": "/site-map",
+            "text": "Site Map",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First Name*",
+            "First-Name"
+          ],
+          "region": "main",
+          "form": "Contact General Enquiry",
+          "required": true,
+          "xpath": "//form[@id='wf-form-Contact-General-Enquiry']//input[@name='First-Name']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name*",
+            "Last-Name"
+          ],
+          "region": "main",
+          "form": "Contact General Enquiry",
+          "required": true,
+          "xpath": "//form[@id='wf-form-Contact-General-Enquiry']//input[@name='Last-Name']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email Address*",
+            "email"
+          ],
+          "region": "main",
+          "form": "Contact General Enquiry",
+          "required": true,
+          "xpath": "//form[@id='wf-form-Contact-General-Enquiry']//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company Name",
+            "Company-Name"
+          ],
+          "region": "main",
+          "form": "Contact General Enquiry",
+          "xpath": "//form[@id='wf-form-Contact-General-Enquiry']//input[@name='Company-Name']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "What can we help with?*",
+            "field"
+          ],
+          "region": "main",
+          "form": "Contact General Enquiry",
+          "required": true,
+          "options": [
+            "Select one...",
+            "Insurance agency / agent",
+            "Need to file a claim",
+            "Interested in partnering with Adaptive",
+            "Business looking for insurance coverage"
+          ],
+          "xpath": "//form[@id='wf-form-Contact-General-Enquiry']//select[@name='field']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Contact us"
+          ],
+          "region": "main",
+          "form": "Contact General Enquiry",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "//form[@id='wf-form-Contact-General-Enquiry']//input[@value='Contact us']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/contact"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /who-we-help, shares 66% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Careers at Adaptive Insurance | Austin Climate Insurtech",
+      "sharedHeadings": [
+        "We have 4 open positions",
+        "Director of Marketing",
+        "Revenue Operations Associate",
+        "General Application",
+        "Territory Sales Manager",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "dropdown",
+          "words": [
+            "Filter by team",
+            "field"
+          ],
+          "region": "main",
+          "form": "Html Form",
+          "options": [
+            "All teams",
+            "Sales",
+            "Operations"
+          ],
+          "xpath": "//select[@id='careers-team-filter']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/careers"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Filter by location",
+            "field"
+          ],
+          "region": "main",
+          "form": "Html Form",
+          "options": [
+            "All locations",
+            "Austin, TX",
+            "United States - Remote"
+          ],
+          "xpath": "//select[@id='careers-location-filter']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/careers"
+        },
+        {
+          "kind": "search field",
+          "words": [
+            "Search open positions",
+            "field"
+          ],
+          "region": "main",
+          "form": "Html Form",
+          "xpath": "//input[@id='careers-search']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/careers"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/careers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/careers"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /site-map, shares 61% of its layout and 17% of its headings)"
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Adaptive Insurance",
+      "sharedHeadings": [
+        "Website Privacy Policy",
+        "Table of Contents",
+        "HOW ADAPTIVE USES YOUR PERSONAL INFORMATION",
+        "Independent Agents",
+        "Information Collected on Adaptive’s Website",
+        "Adaptive’s Sources of Information About You",
+        "Browsers and Security",
+        "Links to Other Sites",
+        "Protecting Your Personal Information from Unauthorized Access",
+        "Changes to this Statement",
+        "PRIVACY NOTICE FOR CALIFORNIA RESIDENTS",
+        "Information We Collect",
+        "Category",
+        "Examples",
+        "Collected",
+        "Identifiers",
+        "Protected classification characteristics under California or federal law",
+        "Commercial information",
+        "Biometric information",
+        "Internet or other similar network activity",
+        "Geolocation data",
+        "Sensory data",
+        "Professional or employment-related information",
+        "Inferences drawn from other personal information",
+        "Use of Personal Information",
+        "Sharing Personal Information",
+        "Disclosures of Personal Information for a Business Purpose",
+        "Sale of Personal Information",
+        "Your Rights and Choices",
+        "Access to Specific Information and Data Portability Rights",
+        "Deletion Request Rights",
+        "Exercising Access, Data Portability, and Deletion Rights",
+        "Response Timing and Format",
+        "Personal Information Sales Opt-Out and Opt-In Rights",
+        "Non-Discrimination",
+        "Changes to Our Privacy Policy",
+        "CONTACT US",
+        "Important Privacy Choices for Consumers",
+        "Your Rights",
+        "Your Choices",
+        "Time Sensitive Reply",
+        "What Does Adaptive Insurance Do With Your Information?",
+        "What?",
+        "Why?",
+        "How?",
+        "Reasons we can share your personal information",
+        "Does Adaptive Insurance Services share?",
+        "Can you limit this sharing?",
+        "For our marketing purposes:Such as offering our products and services to you",
+        "For joint marketing with other financial companies",
+        "For our affiliates to market to you",
+        "For non-affiliates to market to you",
+        "To limit our sharing",
+        "Note:",
+        "Questions?",
+        "Who is providing this notice?",
+        "How does Adaptive Insurance protect my information?",
+        "How does Adaptive Insurance collect my information?",
+        "Why can’t I limit all sharing?",
+        "Definitions",
+        "Affiliates",
+        "Non-affiliates",
+        "Joint marketing",
+        "State Laws:",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "site-map",
+          "count": 1,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/privacy-policy",
+            "to": "https://www.adaptiveinsurance.com/site-map",
+            "href": "/site-map",
+            "text": "Site Map",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/privacy-policy"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/privacy-policy"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /license-numbers, shares 67% of its layout and 1% of its headings)"
+      }
+    },
+    {
+      "id": "terms-conditions",
+      "name": "TermsConditionsPage",
+      "urlPatterns": [
+        "/terms-conditions"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/terms-conditions"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms and Conditions | Adaptive Insurance",
+      "sharedHeadings": [
+        "Terms & Conditions",
+        "Table of Contents",
+        "1",
+        "You Agree to These Terms and Conditions",
+        "2",
+        "You Authorize Us to Access Your Information",
+        "3",
+        "You Make Representations and Warranties to Us.",
+        "4",
+        "We Disclaim All Warranties to You",
+        "5",
+        "We Limit Our Liability to You",
+        "6",
+        "We Prohibit Certain Illegal Conduct.",
+        "7",
+        "Your Personal Information is Subject to Our Privacy Policy",
+        "8",
+        "You Agree to Protect Our Intellectual Property",
+        "9",
+        "You Agree Not to Use Our Trademarks Without Our Permission",
+        "10",
+        "You Agree Not to Use Any Site Content Without Our Permission",
+        "11",
+        "12",
+        "We Grant You a License to Use the Site",
+        "13",
+        "We Do Not Endorse Linked Websites",
+        "14",
+        "Your Submissions Become Our Property",
+        "15",
+        "U.S. Government Users are Subject to DFARS Restrictions.",
+        "16",
+        "17",
+        "You Must Comply with Applicable Laws and Regulations",
+        "18",
+        "You Must Complete All Steps to Obtain Insurance Coverage",
+        "19",
+        "20",
+        "You Agree to Comply with the Terms for Electronic Transactions",
+        "21",
+        "We May Contact You Using Text or Call",
+        "22",
+        "We May Terminate These Terms and Conditions Without Notice",
+        "23",
+        "Some Provisions Survive Termination",
+        "24",
+        "These Terms and Conditions State Our Entire Agreement",
+        "25",
+        "You May Not Assign These Terms and Conditions.",
+        "26",
+        "You Agree to Our Governing Law and Jurisdictional Requirements",
+        "27",
+        "You Waive Any Jury Trial and Class Action Rights",
+        "28",
+        "Only Unenforceable Terms will be Severed.",
+        "29",
+        "Our Rights are not Waived by Our Failure to Exercise a Right",
+        "30",
+        "Contact Us",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "site-map",
+          "count": 1,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/terms-conditions",
+            "to": "https://www.adaptiveinsurance.com/site-map",
+            "href": "/site-map",
+            "text": "Site Map",
+            "hidden": true
+          }
+        },
+        {
+          "template": "old-pages-electronic-agreement",
+          "count": 1,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/terms-conditions",
+            "to": "https://www.adaptiveinsurance.com/old-pages/electronic-agreement",
+            "href": "/old-pages/electronic-agreement",
+            "text": "Agreement to Conduct Electronic Transactions"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/terms-conditions"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/terms-conditions"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /old-pages/electronic-agreement, shares 61% of its layout and 13% of its headings)"
+      }
+    },
+    {
+      "id": "license-numbers",
+      "name": "LicenseNumbersPage",
+      "urlPatterns": [
+        "/license-numbers"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/license-numbers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "State Insurance License Numbers | Adaptive Insurance",
+      "sharedHeadings": [
+        "State License Numbers",
+        "Adaptive NPN",
+        "State",
+        "Alabama",
+        "Alaska",
+        "Arizona",
+        "Arkansas",
+        "California",
+        "Colorado",
+        "Connecticut",
+        "Delaware",
+        "District of Columbia",
+        "Florida",
+        "Georgia",
+        "Idaho",
+        "Illinois",
+        "Indiana",
+        "Iowa",
+        "Kansas",
+        "Kentucky",
+        "Louisiana",
+        "Maine",
+        "Maryland",
+        "Massachusetts",
+        "Michigan",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Hampshire",
+        "New Jersey",
+        "New Mexico",
+        "New York",
+        "North Carolina",
+        "North Dakota",
+        "Ohio",
+        "Oklahoma",
+        "Oregon",
+        "Pennsylvania",
+        "Rhode Island",
+        "South Carolina",
+        "South Dakota",
+        "Tennessee",
+        "Texas",
+        "Utah",
+        "Vermont",
+        "Virginia",
+        "Washington",
+        "West Virginia",
+        "Wisconsin",
+        "Wyoming",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "site-map",
+          "count": 1,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/license-numbers",
+            "to": "https://www.adaptiveinsurance.com/site-map",
+            "href": "/site-map",
+            "text": "Site Map",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/license-numbers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/license-numbers"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /who-we-help, shares 71% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "who-we-help",
+      "name": "WhoWeHelpPage",
+      "urlPatterns": [
+        "/who-we-help/*"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/who-we-help/agents-and-brokers",
+        "https://www.adaptiveinsurance.com/who-we-help/businesses",
+        "https://www.adaptiveinsurance.com/who-we-help/residential"
+      ],
+      "repeated": true,
+      "knownUrls": 3,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "What We Offer",
+        "Help close the protection gap with our specialty solutions",
+        "Power Outage Coverage",
+        "Deductible Buy-Back",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Previous testimonial"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Previous testimonial']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help/agents-and-brokers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Next testimonial"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Next testimonial']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help/agents-and-brokers"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 3,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help/agents-and-brokers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 3,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help/agents-and-brokers"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 86% the same, headings 24%) and share the address pattern /who-we-help/*; joined by: the layouts agree, with some headings shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "who-we-help-partners",
+      "name": "WhoWeHelpPartnersPage",
+      "urlPatterns": [
+        "/who-we-help/partners"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/who-we-help/partners"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Embedded Insurance and White Label Solutions | Adaptive Insurance",
+      "sharedHeadings": [
+        "Partners",
+        "Why Partner with Adaptive",
+        "Adaptive is built for speed, meaning minimal lift on your team.",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help/partners"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/who-we-help/partners"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /site-map, shares 70% of its layout and 25% of its headings)"
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/blog/the-u-s-power-grid-is-changing---heres-what-it-means-for-your-business",
+        "https://www.adaptiveinsurance.com/blog/why-fast-insurance-payouts-matter-for-small-businesses",
+        "https://www.adaptiveinsurance.com/blog/how-to-know-if-your-flood-insurance-coverage-is-enough",
+        "https://www.adaptiveinsurance.com/blog/what-is-gridprotect-and-how-can-it-keep-your-business-moving",
+        "https://www.adaptiveinsurance.com/blog/what-is-parametric-insurance-how-it-works-and-when-it-helps"
+      ],
+      "repeated": true,
+      "knownUrls": 5,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Frequently Asked Questions",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 15,
+          "example": {
+            "from": "https://www.adaptiveinsurance.com/blog/the-u-s-power-grid-is-changing---heres-what-it-means-for-your-business",
+            "to": "https://www.adaptiveinsurance.com/blog/what-is-gridprotect-and-how-can-it-keep-your-business-moving",
+            "href": "/blog/what-is-gridprotect-and-how-can-it-keep-your-business-moving",
+            "text": "GridProtect"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 5,
+          "seenOn": "https://www.adaptiveinsurance.com/blog/the-u-s-power-grid-is-changing---heres-what-it-means-for-your-business"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 5,
+          "seenOn": "https://www.adaptiveinsurance.com/blog/the-u-s-power-grid-is-changing---heres-what-it-means-for-your-business"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 93% the same, headings 7%) and share the address pattern /blog/*; joined by: a listing: nearly the same layout, in one folder pattern (10 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "old-pages-electronic-agreement",
+      "name": "OldPagesElectronicAgreementPage",
+      "urlPatterns": [
+        "/old-pages/electronic-agreement"
+      ],
+      "pages": [
+        "https://www.adaptiveinsurance.com/old-pages/electronic-agreement"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Electronic Agreement",
+      "sharedHeadings": [
+        "Electronic Agreement",
+        "1",
+        "Acceptance of Terms",
+        "2",
+        "Consent to Electronic Communications",
+        "3",
+        "Electronic Signatures",
+        "4",
+        "Updating Your Information",
+        "5",
+        "Withdrawal of Consent",
+        "Access to Paper Copies",
+        "6",
+        "Changes to this Agreement",
+        "7",
+        "Governing Law",
+        "8",
+        "Contact Information",
+        "Gain the upper hand on Mother Nature"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Enter your email to get the latest news",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "required": true,
+          "xpath": "(//input[@id='email'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/old-pages/electronic-agreement"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "(//button[normalize-space()='Subscribe'])[1]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://www.adaptiveinsurance.com/old-pages/electronic-agreement"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms-conditions, shares 61% of its layout and 13% of its headings)"
+      }
+    }
+  ],
+  "skipped": [],
+  "consent": "#cw-btn-accept-all",
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "At least 6 links and buttons on 6 pages have nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/blog/the-u-s-power-grid-is-changing---heres-what-it-means-for-your-business",
+          "says": "`<a href=\"#\">`, on 5 pages: /blog/the-u-s-power-grid-is-changing---heres-what-it-means-for-your-business, /blog/why-fast-insurance-payouts-matter-for-small-businesses, /blog/how-to-know-if-your-flood-insurance-coverage-is-enough and 2 more"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/about",
+          "says": "`<a href=\"https://montaukcap.com/\">`"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/about",
+          "says": "`<a href=\"https://www.congruentvc.com/\">`"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/about",
+          "says": "`<a href=\"https://generation.space/\">`"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/about",
+          "says": "`<a href=\"https://iagfiremarkventures.com/\">`"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/about",
+          "says": "`<a href=\"https://sunna.vc/\">`"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "unlisted": "Up to 3 more may not be listed: the crawl notes the first 5 different ones on each page (/about showed 8, 5 listed).",
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "2 links to other sites lead nowhere: the pages are gone",
+      "where": [
+        {
+          "url": "https://app.elly.ai/job-board/cmrdl3zs100f702l28szwe5o1/cmrdq40x900ua02lb8b03wf8b",
+          "says": "answered 404; linked from /careers",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/careers"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://app.elly.ai/job-board/cmrdl3zs100f702l28szwe5o1/cmrdlhktx008m02if0820odl2",
+          "says": "answered 404; linked from /careers",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/careers"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-15",
+      "severity": "minor",
+      "title": "5 pages have no main heading",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/site-map",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/solutions",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/who-we-help",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/wind-hail-deductible-calculator",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/careers",
+          "says": "no h1 with words shown"
+        }
+      ],
+      "why": "Screen reader users jump to the h1 to learn what a page is, and search engines read it as the page's subject; none, or several competing, says neither.",
+      "fix": "Give each page one h1 naming what it shows; the site's name in the header is not it."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "2 pages have no description for search results",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/blog/why-fast-insurance-payouts-matter-for-small-businesses",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/old-pages/electronic-agreement",
+          "says": "no meta description"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-41",
+      "severity": "minor",
+      "title": "1 form field on 30 pages has no visible label, only a placeholder",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/",
+          "says": "`<input name=\"email\">`, on every page"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "why": "A screen reader reads the placeholder out, so the field is named; but the placeholder vanishes once typing starts, so a visitor who looks back cannot see what the field was for, and placeholder text is often too faint to read. Accessibility audits flag it.",
+      "fix": "Give each field a visible <label for=\"its id\">; keep the placeholder, if at all, as an example of what to type."
+    },
+    {
+      "code": "SITE-16",
+      "severity": "minor",
+      "title": "1 link on 1 page points to a part of the page that is not there",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/blog",
+          "says": "`<a href=\"#blog-posts\">`"
+        }
+      ],
+      "listed": [
+        "link",
+        "links"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /blog has 5 like the one listed.",
+      "why": "A visitor clicks and nothing happens: the link names a #part no element on the page has.",
+      "fix": "Give the part it means the id the link names, or point the link at the right one."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "2 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)"
+        },
+        {
+          "url": "https://www.adaptiveinsurance.com/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Content-Security-Policy."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.adaptiveinsurance.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    },
+    {
+      "code": "SITE-39",
+      "severity": "info",
+      "unconfirmed": true,
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "2 links to other sites did not answer the crawler: unconfirmed (many sites block automated visitors); open each in a browser",
+      "where": [
+        {
+          "url": "https://app.elly.ai/job-board/cmrdl3zs100f702l28szwe5o1/cmx3x06hf002702l52faxj3ca",
+          "says": "answered 500, asked twice; linked from /careers",
+          "offSite": true
+        },
+        {
+          "url": "https://app.elly.ai/job-board/cmrdl3zs100f702l28szwe5o1/cmw0xzm5o000e02l21vzgia8x",
+          "says": "answered 500, asked twice; linked from /careers",
+          "offSite": true
+        }
+      ],
+      "why": "Many sites block an automated visitor, or answer it slowly, while they answer a person: the crawler cannot tell a site that turned it away from one that is down, so this is not said as a fact.",
+      "fix": "Open each in a browser. If it does not load there either, point the link at where the page lives now, or take it out."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Solutions"
+      ],
+      "region": "header",
+      "xpath": "//div[normalize-space()='Solutions']",
+      "stability": "OK",
+      "pages": 27,
+      "seenOn": "https://www.adaptiveinsurance.com/site-map"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Who We Help"
+      ],
+      "region": "header",
+      "xpath": "//div[normalize-space()='Who We HelpWHO WE HELP']",
+      "stability": "OK",
+      "pages": 27,
+      "seenOn": "https://www.adaptiveinsurance.com/site-map"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Resources"
+      ],
+      "region": "header",
+      "xpath": "//div[normalize-space()='ResourcesRESOURCES']",
+      "stability": "OK",
+      "pages": 27,
+      "seenOn": "https://www.adaptiveinsurance.com/site-map"
+    }
+  ]
+}

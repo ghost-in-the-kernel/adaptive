@@ -1,0 +1,47 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "42a63110247684418f733755fdc82730566e37d2",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-17T19:14:13.506Z",
+  "command": "suite-builder build https://www.adaptiveinsurance.com/",
+  "templates": "crawl/www.adaptiveinsurance.com.templates.json",
+  "crawl": "crawl/www.adaptiveinsurance.com.crawl.json",
+  "crawlFileSaved": "2026-12-17T19:14:11.928Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "2ae258679715c115",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ]
+}
